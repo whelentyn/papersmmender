@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+feedparser
+openai
+python-dotenv
+
+arxiv
+numpy
+protobuf
+transformers
+torch
+sentence-transformers
